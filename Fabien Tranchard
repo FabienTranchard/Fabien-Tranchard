@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Créations artisanales en soudure</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+    }
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    .card-content h2 {
+      margin: 0 0 10px 0;
+      font-size: 1.2rem;
+    }
+    .card-content p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      color: #555;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Créations artisanales en soudure</h1>
+    <p>Œuvres uniques façonnées à la main, entre métal et expression artistique</p>
+  </header>
+
+  <main>
+    <section class="gallery">
+
+      <!-- Œuvre 1 -->
+      <article class="card">
+        <img src="images/oeuvre1.jpg" alt="Œuvre en métal soudé" />
+        <div class="card-content">
+          <h2>Titre de l'œuvre</h2>
+          <p>Courte description de l'œuvre : inspiration, matière utilisée, caractère unique.</p>
+        </div>
+      </article>
+
+      <!-- Œuvre 2 -->
+      <article class="card">
+        <img src="images/oeuvre2.jpg" alt="Sculpture en soudure artisanale" />
+        <div class="card-content">
+          <h2>Titre de l'œuvre</h2>
+          <p>Description concise mettant en valeur le travail manuel et l'esthétique.</p>
+        </div>
+      </article>
+
+      <!-- Œuvre 3 -->
+      <article class="card">
+        <img src="images/oeuvre3.jpg" alt="Création métallique artistique" />
+        <div class="card-content">
+          <h2>Titre de l'œuvre</h2>
+          <p>Quelques lignes pour expliquer l'intention artistique et la singularité.</p>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    © 2026 – Créations artisanales en soudure fait main
+  </footer>
+
+</body>
+</html>
